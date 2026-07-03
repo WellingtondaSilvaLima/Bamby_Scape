@@ -1,0 +1,65 @@
+================================================================================
+                               BAMBY SCAPE
+================================================================================
+
+--------------------------------------------------------------------------------
+1. A HISTÓRIA DO JOGO
+--------------------------------------------------------------------------------
+Em um mundo consumido por um apocalipse sombrio e misterioso, a floresta outrora 
+segura tornou-se um pesadelo vivo. As forças das trevas e criaturas monstruosas 
+espreitam nas sombras, consumindo tudo o que encontram pela frente.
+
+Bamby, um jovem e ágil cervo, encontra-se isolado em um deserto desolado sob a 
+luz pálida de uma lua sinistra. Ele é o último sobrevivente de sua espécie e a 
+sua única chance de sobrevivência é correr o mais rápido possível, desviando 
+de perigos mortais espalhados pelo caminho.
+
+Com o som perturbador dos monstros se aproximando a cada segundo, Bamby tem 
+exatamente 3 minutos para escapar desta terra amaldiçoada. Mas o 
+caminho não será fácil: a velocidade do inimigo aumenta progressivamente à 
+medida que o tempo passa, e o menor erro pode colocá-lo cara a cara com o terror.
+
+Será você capaz de guiar Bamby em segurança através deste labirinto de espinhos e 
+pesadelos, ou ele se tornará apenas mais uma vítima da escuridão eterna?
+
+--------------------------------------------------------------------------------
+2. OBJETIVO DO JOGO
+--------------------------------------------------------------------------------
+* Sobreviver por 180 segundos (3 minutos) até o amanhecer ou até alcançar a zona 
+  de fuga segura (Vitória).
+* Evitar os obstáculos que surgem no caminho. Colidir com eles reduz a vida 
+  de Bamby (que começa em 1000 pontos de vida).
+* Gerenciar a barra de vida. Se a vida chegar a 0, uma terrível criatura 
+  irá capturá-lo, resultando em Fim de Jogo (Game Over com Jumpscare).
+* Mecânica de Regeneração: Se você passar mais de 1 segundo (1000ms) sem sofrer 
+  dano, Bamby começará a regenerar 10 pontos de vida por segundo. 
+  Aproveite os momentos de calmaria para recuperar as suas forças!
+
+--------------------------------------------------------------------------------
+3. COMANDOS DE GAMEPLAY (CONTROLES)
+--------------------------------------------------------------------------------
+
+MENU PRINCIPAL:
+* [ Seta para Cima / UP ]      - Navegar para a opção anterior do menu.
+* [ Seta para Baixo / DOWN ]   - Navegar para a próxima opção do menu.
+* [ ENTER ]                    - Confirmar/Selecionar a opção em destaque.
+* [ ESC ]                      - Voltar para o menu principal (nas telas de 
+                                 "Objetivo" ou "Controles").
+
+DURANTE A PARTIDA (GAMEPLAY):
+* [ ESPAÇO ] (Jogo Inativo)    - Inicia a corrida após entrar no modo de jogo.
+* [ ESPAÇO ] (Jogo Ativo)      - Salta sobre obstáculos terrestres.
+* [ ESPAÇO ] (Duas Vezes / Ar) - Executa o Pulo Duplo (Double Jump), permitindo 
+                                 desviar de obstáculos maiores ou mais altos.
+* [ ESC ]                      - Cancela a corrida atual e retorna imediatamente 
+                                 ao Menu Principal.
+
+TELAS FINAIS (GAME OVER / VITÓRIA):
+* [ ENTER ] ou [ ESPAÇO ]      - Volta imediatamente ao Menu Principal.
+  Nota: Se nenhuma tecla for pressionada, o jogo retornará automaticamente ao 
+  Menu Principal após 5 segundos (na tela de derrota/Game Over) ou 10 segundos 
+  (na tela de vitória).
+
+================================================================================
+                    DESVIE DOS OBSTÁCULOS. NÃO DEIXE QUE ELES TE ALCANCEM.
+================================================================================
